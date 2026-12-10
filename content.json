@@ -10,7 +10,7 @@
     "email": "sumithtir@gmail.com",
     "linkedin": "https://www.linkedin.com/in/sumithtir",
     "github": "https://github.com/SUMITH9803",
-    "availability": "Open to AI / ML opportunities",
+    "availability": "AI engineering · Customer support",
     "resume": "assets/tirumala-sumith-resume.pdf",
     "contactIntro": "I’m exploring AI and machine learning opportunities where thoughtful engineering can make a real difference.",
     "photoPosition": 25,
@@ -32,7 +32,7 @@
       "label": "external market-data sources integrated"
     },
     {
-      "value": "7",
+      "value": "8",
       "label": "public project repositories featured below"
     }
   ],
@@ -46,9 +46,25 @@
   },
   "projects": [
     {
-      "title": "Maritime Resume Matcher",
-      "category": "Applied AI · Semantic search",
-      "summary": "A local prototype for comparing maritime role descriptions with resume text using sentence embeddings.",
+      "title": "OLED Deck",
+      "category": "Android · Smart TV companion",
+      "summary": "A native Android dashboard for browsing apps and controlling LG webOS TVs over the local network.",
+      "highlights": [
+        "Pairs directly with the TV for app browsing and playback controls.",
+        "Includes a tablet dashboard, watchlist, themes, and an OLED clock saver."
+      ],
+      "tools": [
+        "Java",
+        "Android",
+        "LG webOS",
+        "WebSocket"
+      ],
+      "url": "https://github.com/SUMITH9803/lg-tv-deck"
+    },
+    {
+      "title": "Maritime Resume Ranker",
+      "category": "Internship · Applied AI",
+      "summary": "An AI engineering internship project for matching maritime role descriptions with resumes using sentence embeddings.",
       "highlights": [
         "Ranks PDF text against role descriptions using normalized semantic similarity.",
         "Includes a Streamlit interface and a local FastAPI endpoint; sample data is used in the public repository."
@@ -160,7 +176,7 @@
       "company": "AI Shipshape Ltd.",
       "date": "Jan 2026 — Jun 2026",
       "place": "Remote · UK",
-      "description": "Worked on a production-grade resume matching system: skill graph generation, live market demand scoring, Gemini-powered job parsing, and data quality tooling."
+      "description": "Contributed to the Maritime Resume Ranker, an internship resume-matching system, through skills graph generation, live market-demand scoring, Gemini-powered job parsing, and data-quality tooling."
     },
     {
       "title": "Web Developer Intern",
