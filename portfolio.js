@@ -89,7 +89,9 @@ function renderTimeline(experience = [], education = []) {
     const main = make('div', 'timeline-main');
     const title = make('div', 'timeline-title');
     title.append(make('h3', '', entry.title), make('span', '', String(entry.place || '').toUpperCase()));
-    main.append(title, make('p', 'timeline-org', entry.company), make('p', 'timeline-description', entry.description));
+    main.append(title);
+    if (entry.company) main.append(make('p', 'timeline-org', entry.company));
+    if (entry.description) main.append(make('p', 'timeline-description', entry.description));
     row.append(main, make('div', 'timeline-mark', String(index + 1).padStart(2, '0')));
     root.append(row);
   });
