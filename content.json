@@ -25,15 +25,15 @@
   "stats": [
     {
       "value": "18,780+",
-      "label": "skills in the knowledge graph"
+      "label": "skills mapped in an internship project"
     },
     {
       "value": "3",
-      "label": "live market data sources"
+      "label": "external market-data sources integrated"
     },
     {
-      "value": "96.5% → near 0%",
-      "label": "placeholder demand values"
+      "value": "7",
+      "label": "public project repositories featured below"
     }
   ],
   "about": {
@@ -46,119 +46,112 @@
   },
   "projects": [
     {
-      "title": "AI Resume Ranker",
-      "category": "Applied AI · Production system",
-      "summary": "A skills intelligence and matching system connecting candidate experience with changing job market demand.",
+      "title": "Maritime Resume Matcher",
+      "category": "Applied AI · Semantic search",
+      "summary": "A local prototype for comparing maritime role descriptions with resume text using sentence embeddings.",
       "highlights": [
-        "Built an 18,780+ skill graph from Lightcast Open Skills, ESCO, and O*NET taxonomies.",
-        "Combined Adzuna, Stack Overflow, and GitHub signals into a cached demand score.",
-        "Added Gemini job description parsing and scripts that reduced placeholder demand values from 96.5% to near zero."
+        "Ranks PDF text against role descriptions using normalized semantic similarity.",
+        "Includes a Streamlit interface and a local FastAPI endpoint; sample data is used in the public repository."
       ],
       "tools": [
         "Python",
-        "Gemini",
-        "REST APIs",
-        "APScheduler"
-      ]
-    },
-    {
-      "title": "Maritime Resume Ranker",
-      "category": "NLP · Domain search",
-      "summary": "A semantic matching proof of concept for maritime recruitment, designed to understand role-specific context beyond keywords.",
-      "highlights": [
-        "Fine-tuned all-MiniLM-L6-v2 on a corpus of 5,000 resumes.",
-        "Ranked resumes against job descriptions using cosine similarity."
-      ],
-      "tools": [
-        "Transformers",
         "Sentence Transformers",
-        "Hugging Face"
-      ]
+        "FastAPI",
+        "Streamlit"
+      ],
+      "url": "https://github.com/SUMITH9803/PS-2_-Maritime_Ranker"
     },
     {
-      "title": "AI Meal Plan Generator",
+      "title": "AI Nutritionist Meal Planner",
       "category": "Generative AI · Personalization",
-      "summary": "A meal planning app that turns nutrition goals and food preferences into a practical weekly plan.",
+      "summary": "A notebook-based meal planning prototype that turns dietary goals and preferences into a multi-day plan.",
       "highlights": [
-        "Generates multi-day personalized plans from calorie targets, diet, and preferences.",
-        "Provides ingredient lists, shopping cost estimates, and daily nutrition summaries."
+        "Collects dietary preferences, allergies, calorie targets, and cuisine choices.",
+        "Produces meal suggestions, ingredient lists, and estimated nutrition and costs."
       ],
       "tools": [
         "Python",
         "LangChain",
-        "Gradio",
-        "Google Generative AI"
-      ]
+        "Gemini",
+        "Gradio"
+      ],
+      "url": "https://github.com/SUMITH9803/ai-nutritionist-meal-planner"
     },
     {
       "title": "Space Rental App",
       "category": "Android · Product engineering",
-      "summary": "A native Android experience to discover, book, and manage event spaces with real-time data sync.",
+      "summary": "A native Android coursework app for discovering, booking, and managing rentable event spaces.",
       "highlights": [
-        "Co-developed a mobile app for browsing and booking event spaces.",
-        "Connected Firebase Authentication and Realtime Database."
+        "Co-developed the app with city-based browsing and booking flows.",
+        "Uses Firebase Authentication and cloud data services; public copy excludes project credentials."
       ],
       "tools": [
         "Kotlin",
-        "Firebase",
-        "Android"
-      ]
+        "Android",
+        "Firebase"
+      ],
+      "url": "https://github.com/SUMITH9803/space-rental-android-app"
     },
     {
-      "title": "Autonomous Vehicle Simulation",
+      "title": "Smart Autonomous Vehicle Simulation",
       "category": "Simulation · Pathfinding",
-      "summary": "A 2D vehicle simulation with interactive controls and collision detection.",
+      "summary": "A 2D Python simulation exploring route planning, obstacle avoidance, and collision detection.",
       "highlights": [
-        "Built with Python and Pygame.",
-        "Modeled real-time driving behavior and pathfinding."
+        "Uses Pygame for an interactive simulation.",
+        "Explores route selection and dynamic obstacle handling."
       ],
       "tools": [
         "Python",
         "Pygame",
-        "Pathfinding"
-      ]
-    },
-    {
-      "title": "Real-time Combat Helmet Prototype",
-      "category": "Embedded AI · Prototype",
-      "summary": "A wearable prototype combining sensors, a microcontroller, and on-device recognition.",
-      "highlights": [
-        "Integrated thermal and night-vision sensors with an ESP8266.",
-        "Prototyped on-device object and facial recognition."
+        "NetworkX"
       ],
-      "tools": [
-        "TensorFlow Lite",
-        "ESP8266",
-        "Arduino"
-      ]
+      "url": "https://github.com/SUMITH9803/smart-autonomous-vehicle-simulation"
     },
     {
       "title": "Wireless Sensor Network Simulation",
       "category": "Networking · Simulation",
-      "summary": "A network simulation exploring packet flow across mixed wireless and wired links.",
+      "summary": "An NS-3 model that sends UDP traffic across a mixed wireless and wired network topology.",
       "highlights": [
-        "Configured Wi-Fi nodes, point-to-point links, and CSMA nodes.",
-        "Analyzed network behavior in NS-3."
+        "Connects Wi-Fi stations, a point-to-point link, and a CSMA segment.",
+        "Produces packet traces for inspection in NS-3 tools."
       ],
       "tools": [
-        "NS-3",
         "C++",
+        "NS-3",
         "Networking"
-      ]
+      ],
+      "url": "https://github.com/SUMITH9803/wireless-sensor-network-simulation"
     },
     {
-      "title": "Tour Guide Robot Simulation",
-      "category": "Robotics · Autonomous navigation",
-      "summary": "A simulated campus tour guide robot with vision and proximity sensing.",
+      "title": "ESP8266 Weather Station",
+      "category": "Embedded systems · IoT",
+      "summary": "An ESP8266 weather display combining sensor readings, network weather data, and an OLED interface.",
       "highlights": [
-        "Designed the robot in CoppeliaSim and Onshape.",
-        "Explored autonomous navigation and obstacle avoidance."
+        "Reads temperature and humidity from a DHT sensor.",
+        "Displays time and weather information without publishing personal Wi-Fi or API credentials."
       ],
       "tools": [
-        "CoppeliaSim",
-        "Onshape",
-        "Robotics"
-      ]
+        "Arduino",
+        "ESP8266",
+        "DHT11",
+        "OLED"
+      ],
+      "url": "https://github.com/SUMITH9803/weather-station-esp8266"
+    },
+    {
+      "title": "Wearable Helmet Motorization Prototype",
+      "category": "Embedded systems · Prototype",
+      "summary": "An Arduino/ESP8266 control sketch for motorizing a non-protective wearable prop prototype.",
+      "highlights": [
+        "Controls two servos from a switch input.",
+        "The repository contains controller code only; third-party helmet models are excluded."
+      ],
+      "tools": [
+        "Arduino",
+        "ESP8266",
+        "Servo control"
+      ],
+      "url": "https://github.com/SUMITH9803/real-time-combat-helmet-prototype"
     }
   ],
   "experience": [

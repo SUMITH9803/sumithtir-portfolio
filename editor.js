@@ -13,7 +13,7 @@ const aboutFields = [
   ['title', 'About heading', 'textarea'], ['paragraphs', 'About text', 'paragraphs'], ['focus', 'Focus area']
 ];
 const repeaters = {
-  projects: { label: 'Project', fields: [['title','Project name'],['category','Category'],['summary','Summary','textarea'],['highlights','Highlights (one per line)','lines'],['tools','Tools / tags (one per line)','lines']] },
+  projects: { label: 'Project', fields: [['title','Project name'],['category','Category'],['summary','Summary','textarea'],['highlights','Highlights (one per line)','lines'],['tools','Tools / tags (one per line)','lines'],['url','Public repository URL (optional)']] },
   experience: { label: 'Role', fields: [['title','Job title'],['company','Company'],['date','Dates'],['place','Location'],['description','Description','textarea']] },
   education: { label: 'Education item', fields: [['title','Qualification'],['detail','Institution / place'],['date','Year / date']] },
   skills: { label: 'Skill group', fields: [['title','Group name'],['detail','Skills (separate with ·)']] },
@@ -112,7 +112,7 @@ function renderEditor() {
 }
 function addItem(key) {
   const defaults = {
-    projects: { title:'New project', category:'Category · Type', summary:'Describe the project.', highlights:['What you built'], tools:['Tool'] },
+    projects: { title:'New project', category:'Category · Type', summary:'Describe the project.', highlights:['What you built'], tools:['Tool'], url:'' },
     experience: { title:'Role', company:'Organization', date:'Dates', place:'Location', description:'Describe your work.' },
     education: { title:'Qualification', detail:'Institution', date:'Year' },
     skills: { title:'Skill group', detail:'Skill · Skill · Skill' },
@@ -169,7 +169,7 @@ document.getElementById('apply-json').addEventListener('click', () => {
     if (!profileKeys.every((key) => typeof parsed.profile[key] === 'string')) throw new Error('Profile fields must stay text values.');
     if (!/^#[\da-f]{6}$/i.test(parsed.brand.accent) || !['stampMark','stampTop','stampBottom'].every((key) => typeof parsed.brand[key] === 'string')) throw new Error('Use a six-digit hex color and text values for the seal.');
     if (typeof parsed.about.title !== 'string' || typeof parsed.about.focus !== 'string' || !parsed.about.paragraphs.every((value) => typeof value === 'string')) throw new Error('About section values must be text.');
-    const shapes = {stats:['value','label'],projects:['title','category','summary'],experience:['title','company','date','place','description'],education:['title','detail','date'],skills:['title','detail']};
+    const shapes = {stats:['value','label'],projects:['title','category','summary','url'],experience:['title','company','date','place','description'],education:['title','detail','date'],skills:['title','detail']};
     for (const [key, fields] of Object.entries(shapes)) if (!parsed[key].every((item) => item && fields.every((fieldName) => typeof item[fieldName] === 'string'))) throw new Error(`Check the text fields in ${key}.`);
     if (!parsed.projects.every((project) => Array.isArray(project.highlights) && Array.isArray(project.tools)) || !parsed.certifications.every((value) => typeof value === 'string')) throw new Error('Project highlights, tools, and certifications must be lists of text.');
     data = parsed;

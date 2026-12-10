@@ -52,6 +52,14 @@ function renderProjects(items = []) {
     const tags = make('div', 'tags');
     (project.tools || []).filter(Boolean).forEach((tool) => tags.append(make('span', '', tool)));
     details.append(tags);
+    const sourceUrl = safeLink(project.url, '');
+    if (sourceUrl.startsWith('https://')) {
+      const sourceLink = make('a', 'project-source-link', 'View public repository ↗');
+      sourceLink.href = sourceUrl;
+      sourceLink.target = '_blank';
+      sourceLink.rel = 'noopener noreferrer';
+      details.append(sourceLink);
+    }
     card.append(visual, details);
     root.append(card);
   });

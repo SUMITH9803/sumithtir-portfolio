@@ -10,3 +10,5 @@
 @media(max-width:680px){.footer{justify-content:space-between}.footer>span{margin-left:0}.footer>a:last-child{margin-left:0}}
 :focus-visible{outline:2px solid var(--orange);outline-offset:3px}
 
+
+.project-source-link{display:inline-flex;align-items:center;margin-top:18px;padding-bottom:5px;border-bottom:1px solid var(--orange);color:var(--orange);font:600 10px var(--mono);letter-spacing:.04em;text-decoration:none;text-transform:uppercase;transition:color .2s ease,border-color .2s ease}.project-source-link:hover{color:var(--ink);border-color:var(--ink)}
