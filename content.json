@@ -75,19 +75,29 @@
     },
     {
       "title": "OLED Deck",
-      "category": "Android · Smart TV companion",
-      "summary": "A native Android dashboard for browsing apps and controlling LG webOS TVs over the local network.",
+      "category": "Android · LG webOS · Tablet companion",
+      "summary": "A native Android companion that turns a tablet into a direct local-network deck for LG webOS TVs, pairing app discovery and playback control with entertainment discovery, a customizable dashboard, and an OLED clock saver.",
       "highlights": [
-        "Pairs directly with the TV for app browsing and playback controls.",
-        "Includes a tablet dashboard, watchlist, themes, and an OLED clock saver."
+        "Pairs directly with an LG webOS TV over the trusted home network; no cloud account, Home Assistant, or companion server is needed.",
+        "Browses TV-installed apps and artwork, manages favorites, launches apps, and provides power, input, volume, remote, and trackpad controls.",
+        "Adds JustWatch India film discovery, a local watchlist, a configurable sleep timer, and an always-on-style OLED clock saver.",
+        "Includes 18 themes, per-theme appearance controls, Wi-Fi diagnostics, optional speed testing, and tablet orientation settings.",
+        "Built as a native Java Android app; screenshots and pairing/build notes are available in the project README."
       ],
       "tools": [
         "Java",
         "Android",
-        "LG webOS",
-        "WebSocket"
+        "LG webOS SSAP",
+        "WebSocket",
+        "JustWatch",
+        "Android tablet"
       ],
-      "url": "https://github.com/SUMITH9803/lg-tv-deck"
+      "url": "https://github.com/SUMITH9803/lg-tv-deck",
+      "image": "assets/oled-deck/dashboard.png",
+      "imageAlt": "OLED Deck running on an Android tablet, showing TV apps, playback controls, sleep timer, and film discovery",
+      "imageLayout": "tablet",
+      "caseStudyUrl": "https://github.com/SUMITH9803/lg-tv-deck#what-it-does",
+      "caseStudyLabel": "Features & setup"
     },
     {
       "title": "Maritime Resume Ranker",

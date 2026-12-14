@@ -13,6 +13,17 @@ The portfolio features [Nourish AI v3.0.0](https://github.com/SUMITH9803/ai-nutr
 - [Read the Nourish AI case study](https://github.com/SUMITH9803/ai-nutritionist-meal-planner#why-it-was-built)
 - [Download the arm64 Android APK](https://github.com/SUMITH9803/ai-nutritionist-meal-planner/releases/download/v3.0.0/Nourish-AI-v3.0.0-update.apk)
 
+## Featured Android project: OLED Deck
+
+[OLED Deck](https://github.com/SUMITH9803/lg-tv-deck) turns an Android tablet into a native local-network companion for LG webOS TVs. It is designed for people who want TV app browsing and playback controls on a tablet, plus a customizable entertainment dashboard and a low-distraction OLED clock saver.
+
+The app pairs directly with the TV, reads its installed app catalog and artwork, launches apps, and provides power, input, volume, remote, and trackpad controls. It also includes JustWatch India discovery, a local watchlist, a sleep timer, 18 themes with appearance controls, and tablet diagnostics. It is written in Java for Android and does not require a cloud account or companion server.
+
+![OLED Deck dashboard on an Android tablet](assets/oled-deck/dashboard.png)
+
+- [Project source, screenshots, pairing guide, and build instructions](https://github.com/SUMITH9803/lg-tv-deck)
+- The project README documents its local-network behavior, permissions, tested tablet, and known TLS limitation.
+
 ## Preview locally
 
 From the repository root, run:

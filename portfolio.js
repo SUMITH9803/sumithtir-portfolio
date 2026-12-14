@@ -44,7 +44,7 @@ function renderProjects(items = []) {
     visual.append(visualTop, visualCore, make('span', 'visual-orbit orbit-a'), make('span', 'visual-orbit orbit-b'));
     if (project.image) {
       visual.classList.add('visual-has-screenshot');
-      const screenshot = make('img', 'project-screen-image');
+      const screenshot = make('img', `project-screen-image${project.imageLayout === 'tablet' ? ' project-screen-image-tablet' : ''}`);
       screenshot.src = safeLink(project.image);
       screenshot.alt = project.imageAlt || `${project.title} app screenshot`;
       screenshot.loading = 'lazy';
