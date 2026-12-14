@@ -42,6 +42,14 @@ function renderProjects(items = []) {
     visualCore.append(make('span', 'visual-index', String(index + 1).padStart(2, '0')));
     visualCore.append(make('span', 'visual-word', String(project.title || 'Project').split(' ').slice(0, 2).join(' ').toUpperCase()));
     visual.append(visualTop, visualCore, make('span', 'visual-orbit orbit-a'), make('span', 'visual-orbit orbit-b'));
+    if (project.image) {
+      visual.classList.add('visual-has-screenshot');
+      const screenshot = make('img', 'project-screen-image');
+      screenshot.src = safeLink(project.image);
+      screenshot.alt = project.imageAlt || `${project.title} app screenshot`;
+      screenshot.loading = 'lazy';
+      visual.append(screenshot);
+    }
     const details = make('div', 'project-details');
     details.append(make('p', 'project-type', project.category));
     details.append(make('h3', '', project.title));
@@ -52,6 +60,22 @@ function renderProjects(items = []) {
     const tags = make('div', 'tags');
     (project.tools || []).filter(Boolean).forEach((tool) => tags.append(make('span', '', tool)));
     details.append(tags);
+    const links = [
+      { label: project.urlLabel || 'Project source', url: project.url },
+      { label: project.caseStudyLabel || 'Case study', url: project.caseStudyUrl },
+      { label: project.downloadLabel || 'Download', url: project.downloadUrl },
+    ].filter((link) => link.url);
+    if (links.length) {
+      const actions = make('div', 'project-links');
+      links.forEach((link) => {
+        const anchor = make('a', '', `${link.label} ↗`);
+        anchor.href = safeLink(link.url);
+        anchor.target = '_blank';
+        anchor.rel = 'noreferrer';
+        actions.append(anchor);
+      });
+      details.append(actions);
+    }
     const sourceUrl = safeLink(project.url, '');
     if (sourceUrl.startsWith('https://')) {
       const sourceLink = make('a', 'project-source-link', 'View public repository ↗');

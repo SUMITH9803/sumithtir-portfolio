@@ -33,7 +33,7 @@
     },
     {
       "value": "8",
-      "label": "public project repositories featured below"
+      "label": "8 public project repositories featured below"
     }
   ],
   "about": {
@@ -45,6 +45,34 @@
     "focus": "Applied AI & product systems"
   },
   "projects": [
+    {
+      "title": "Nourish AI · Meal Planner & Food Journal",
+      "category": "Applied AI · Mobile product · v3.0.0",
+      "summary": "A cross-platform meal-planning and food-journaling app that pairs flexible weekly food rules and regional recipes with editable plans, local tracking, and clearly labeled nutrition and market references.",
+      "image": "assets/nourish-ai/home.png",
+      "imageAlt": "Nourish AI home screen showing the daily food log, plan creation, and recent plans",
+      "highlights": [
+        "Built for people planning everyday meals around nutrition goals, vegetarian schedules, food traditions, preparation time, and grocery budgets.",
+        "Creates Gemini-assisted multi-day plans with Veg / Non-veg / Eggetarian rules, meal swaps, quicker alternatives, regional cuisines, and a grocery list.",
+        "Adds an optional local-only body profile, editable weekly weight trend, stall suggestions, and photo-based food logging.",
+        "Checks selected foods against USDA composition records and shows dated India national-average prices for matching INR grocery items; both remain references, not guaranteed meal nutrition or local store quotes.",
+        "Built with Expo, React Native, TypeScript, Expo Router, Gemini, AsyncStorage, SecureStore, Reanimated, and native Android packaging."
+      ],
+      "tools": [
+        "Expo",
+        "React Native",
+        "TypeScript",
+        "Gemini API",
+        "USDA FoodData Central",
+        "Android"
+      ],
+      "url": "https://github.com/SUMITH9803/ai-nutritionist-meal-planner",
+      "urlLabel": "Project source",
+      "caseStudyUrl": "https://github.com/SUMITH9803/ai-nutritionist-meal-planner#why-it-was-built",
+      "caseStudyLabel": "Case study",
+      "downloadUrl": "https://github.com/SUMITH9803/ai-nutritionist-meal-planner/releases/download/v3.0.0/Nourish-AI-v3.0.0-update.apk",
+      "downloadLabel": "Android APK"
+    },
     {
       "title": "OLED Deck",
       "category": "Android · Smart TV companion",
@@ -76,22 +104,6 @@
         "Streamlit"
       ],
       "url": "https://github.com/SUMITH9803/PS-2_-Maritime_Ranker"
-    },
-    {
-      "title": "AI Nutritionist Meal Planner",
-      "category": "Generative AI · Personalization",
-      "summary": "A notebook-based meal planning prototype that turns dietary goals and preferences into a multi-day plan.",
-      "highlights": [
-        "Collects dietary preferences, allergies, calorie targets, and cuisine choices.",
-        "Produces meal suggestions, ingredient lists, and estimated nutrition and costs."
-      ],
-      "tools": [
-        "Python",
-        "LangChain",
-        "Gemini",
-        "Gradio"
-      ],
-      "url": "https://github.com/SUMITH9803/ai-nutritionist-meal-planner"
     },
     {
       "title": "Space Rental App",

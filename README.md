@@ -6,6 +6,13 @@ A responsive static portfolio built with HTML, CSS, and JavaScript. Project and 
 
 [sumith9803.github.io/sumithtir-portfolio](https://sumith9803.github.io/sumithtir-portfolio/)
 
+## Featured mobile project
+
+The portfolio features [Nourish AI v3.0.0](https://github.com/SUMITH9803/ai-nutritionist-meal-planner), a cross-platform meal planner and food journal built with Expo, React Native, TypeScript, and Gemini. Its case study explains the motivation, intended audience, architecture, features, privacy decisions, nutrition-data caveats, and includes app screenshots.
+
+- [Read the Nourish AI case study](https://github.com/SUMITH9803/ai-nutritionist-meal-planner#why-it-was-built)
+- [Download the arm64 Android APK](https://github.com/SUMITH9803/ai-nutritionist-meal-planner/releases/download/v3.0.0/Nourish-AI-v3.0.0-update.apk)
+
 ## Preview locally
 
 From the repository root, run:
